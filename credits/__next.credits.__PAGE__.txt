@@ -1,0 +1,30 @@
+1:"$Sreact.fragment"
+2:"/nkp-biewer-demos/_next/static/chunks/3qfy96eoyh-ek.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+b:"/nkp-biewer-demos/_next/static/chunks/3zt_16xndew4w.js"
+c:I[22016,["$2","$b"],""]
+10:"ViewportBoundary"
+11:I[97367,["$2"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$2"],"$12"]
+14:"$Sreact.suspense"
+:HL["/nkp-biewer-demos/_next/static/chunks/1ap611lst04qn.css","style"]
+6:X
+9:X
+9:C
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"credits","children":[["$","$Lc",null,{"href":"/","children":"← К сравнению"}],["$","h1",null,{"children":"Фотографии и лицензии"}],["$","p",null,{"children":"Фотографии получены с Wikimedia Commons. Фотографии кадрируются в интерфейсе средствами CSS. Для веб-версии отдельные файлы уменьшены в разрешении и сжаты. Оригинальное название, автор и лицензия указаны для каждой фотографии."}],["$","ul",null,{"children":[["$","li","/photos/garden.jpg",{"children":[["$","a",null,{"href":"https://commons.wikimedia.org/wiki/File:Biewer_Terier.jpg","children":"Biewer Terier.jpg"}],["$","span",null,{"children":[" · ","WireSnow"," · "]}],["$","a",null,{"href":"https://creativecommons.org/licenses/by-sa/3.0/","children":"CC BY-SA 3.0"}]]}],["$","li","/photos/portrait.jpg",{"children":[["$","a",null,{"href":"https://commons.wikimedia.org/wiki/File:BiewerTerrier.jpg","children":"BiewerTerrier.jpg"}],["$","span",null,{"children":[" · ","Canarian"," · "]}],["$","a",null,{"href":"https://creativecommons.org/licenses/by-sa/4.0/","children":"CC BY-SA 4.0"}]]}],["$","li","/photos/standing.jpg",{"children":[["$","a",null,{"href":"https://commons.wikimedia.org/wiki/File:BiewerH%C3%BCndin.jpg","children":"BiewerHündin.jpg"}],["$","span",null,{"children":[" · ","Detlef Breiting"," · "]}],["$","a",null,{"href":"https://creativecommons.org/licenses/by-sa/3.0/","children":"CC BY-SA 3.0"}]]}],["$","li","/photos/puppy.jpg",{"children":[["$","a",null,{"href":"https://commons.wikimedia.org/wiki/File:Biewer_Welpe_Worms.jpg","children":"Biewer Welpe Worms.jpg"}],["$","span",null,{"children":[" · ","Sciencia58"," · "]}],["$","a",null,{"href":"https://creativecommons.org/licenses/by-sa/4.0/","children":"CC BY-SA 4.0"}]]}],["$","li","/photos/female.jpg",{"children":[["$","a",null,{"href":"https://commons.wikimedia.org/wiki/File:Biewer_Yorkshire_Terrier_-_female_dog.jpg","children":"Biewer Yorkshire Terrier - female dog.jpg"}],["$","span",null,{"children":[" · ","Sciencia58"," · "]}],["$","a",null,{"href":"https://creativecommons.org/publicdomain/zero/1.0/","children":"CC0 1.0"}]]}],["$","li","/photos/companion.jpg",{"children":[["$","a",null,{"href":"https://commons.wikimedia.org/wiki/File:Biewer_Yorkshire_Terrier_2.jpg","children":"Biewer Yorkshire Terrier 2.jpg"}],["$","span",null,{"children":[" · ","Sciencia58"," · "]}],["$","a",null,{"href":"https://creativecommons.org/publicdomain/zero/1.0/","children":"CC0 1.0"}]]}]]}],["$","p",null,{"children":"Выставки, результаты, питомники и записи о собаках подготовлены как вымышленные примеры. Раздел о породе содержит ссылки на зарубежные кинологические источники."}]]}],["$Ld"],"$Le"]}],"p":"$@f","v":null,"s":"$6"}}]]
+7:[["children",{"s":"credits","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":"$9","s":"$6"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/nkp-biewer-demos/_next/static/chunks/1ap611lst04qn.css","precedence":"next"}],["$","script","script-0",{"src":"/nkp-biewer-demos/_next/static/chunks/3qfy96eoyh-ek.js","async":true}]],["$","html",null,{"lang":"ru","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Фотографии и лицензии · НКП бивер-терьеров"}],["$","meta","1",{"name":"description","content":"Пять вариантов сайта Национального клуба породы бивер-терьер"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}]]}]}],null]}],null]}],"p":"$@15","v":null,"s":"$6"}},"a":"$@16","u":"$@17","b":"t1zJ0HFjgZcmPuxTZfucZ"}
+18:I[97367,["$2"],"OutletBoundary"]
+d:["$","script","script-0",{"src":"/nkp-biewer-demos/_next/static/chunks/3zt_16xndew4w.js","async":true}]
+e:["$","$L18",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+6:300
+19:null
+17:true
+6:C
+16:0
+8:"$undefined"
+5:"$undefined"
+15:"$undefined"
+f:"$undefined"
